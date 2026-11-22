@@ -153,13 +153,6 @@ export function Navbar({ darkTop = false }: { darkTop?: boolean }) {
                   {n.sobreNosotros[locale]}
                 </DropdownMenuItem>
                 <DropdownMenuSeparator />
-                <DropdownMenuItem
-                  className="py-1.5"
-                  onSelect={() => router.push('/paseo')}
-                >
-                  {n.paseo[locale]}
-                </DropdownMenuItem>
-                <DropdownMenuSeparator />
                 {/* Language switcher — same dropdown styles */}
                 <div className="flex items-center justify-between gap-2 px-1.5 py-1">
                   <span className="text-xs text-white/60">

@@ -13,4 +13,5 @@
 - Wants shared UI (e.g. the navbar) to render identically on every route — same styling and same top-of-page contrast behavior per page background — rather than diverging per page. Confidence: 0.6
 - When a data field is empty or a placeholder (`0 m²`), wants it filled from real values already present in the record/source data — never invented or left as zeros/placeholders. Confidence: 0.6
 - Wants detail content shown in full, not abbreviated: descriptions must not be truncated with "…" and the complete amenity/feature list must be displayed, even when the source data must be re-imported to store it untruncated. Confidence: 0.6
+- Expects changes to be strictly scoped to what was asked: removing a menu entry/nav button should leave the underlying page, route and feature intact ("only that, not the page"). Confidence: 0.65
 - Wants the navbar fully transparent at the top of the page and only gaining its blurred/tinted background once the page is scrolled; in light mode the text and icons must turn white while in that top-transparent state. Confidence: 0.6
