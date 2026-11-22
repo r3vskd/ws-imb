@@ -1,0 +1,871 @@
+NOCNOK CRM — PROPIEDADES FILTRADAS
+==============================================================================
+Generado: 2026-11-22 11:29
+Filtro: Estatus = "Publicada"  Y  Responsable = "Wendy Guadalupe Sanchez Villalobos"
+Fuente: GET https://app.nocnok.com/api/v1/properties (cuenta 162453)
+
+RESULTADO
+  · Propiedades que cumplen el filtro: 57
+  · Total en la cuenta: 153
+  · Publicadas en total: 99
+
+ENUMERACIÓN DE PROPIEDADES (57)
+------------------------------------------------------------------------------
+001  NN-HAB381  ·  WS005  ·  DEPARTAMENTO ESTUDIO EN RENTA  ·  Publicada
+002  NN-HAG156  ·  WS009  ·  RENTA DEPARTAMENTO HEROES  ·  Publicada
+003  NN-HAG163  ·  WS007  ·  Departamento en renta en Los Héroes, Mérida, Yucatán  ·  Publicada
+004  NN-HAG177  ·  WS008  ·  Departamento en renta en Los Héroes, Mérida, Yucatán  ·  Publicada
+005  NN-HAW945  ·  WS010  ·  CASA EN RENTA PRIVADA ESMERALDA,Héroes, Mérida, Yuc  ·  Publicada
+006  NN-HAX002  ·  WS028  ·  DEPARTAMENTO EN RENTA CHICXULUB,YUC.  ·  Publicada
+007  NN-HCH960  ·  WS029  ·  DEPARTAMENTO EN RENTA CHICXULUB PUERTO  ·  Publicada
+008  NN-HCH974  ·  WS025  ·  DEPARTAMENTO EN RENTA VERGEL II  ·  Publicada
+009  NN-HCJ343  ·  WS036  ·  Townhouse en venta al norte de Mérida | Villas del Conde | Dzitya  ·  Publicada
+010  NN-HCJ475  ·  WS037  ·  Terreno en Venta en Entreparques | Tixcuytun  ·  Publicada
+011  NN-HCJ482  ·  WS038  ·  Venta de Casa en Residencial | Mérida Yucatán  ·  Publicada
+012  NN-HCJ497  ·  WS039  ·  Terreno en Venta en Residencial KANAN, Conkal  ·  Publicada
+013  NN-HCJ512  ·  WS041  ·  Excelente terreno en esquina en Altabrisa, Mérida Yucatán.  ·  Publicada
+014  NN-HCJ545  ·  WS042  ·  Casa nueva en venta en fraccionamiento Dzitya Mérida, Yucatán  ·  Publicada
+015  NN-HCJ561  ·  WS043  ·  CASA EN DZITYÁ ENTREGA - INMEDIATA. EXCELENTE UBICACION.  ·  Publicada
+016  NN-HCJ580  ·  WS044  ·  RESIDENCIA DZITYA ENTREGA INMEDIATA  ·  Publicada
+017  NN-HCK019  ·  WS045  ·  Terrenos en Conkal - Por Fracciones  ·  Publicada
+018  NN-HCK024  ·  WS046  ·  Casa en Venta pensiones por el Niplito de Tanlum, Mérida, Yucatán.  ·  Publicada
+019  NN-HCK070  ·  WS047  ·  En venta Residencia en privada, Praderas del Mayab.  ·  Publicada
+020  NN-HCK169  ·  WS050  ·  En Venta Casa con Piscina, en Montes de Amé  ·  Publicada
+021  NN-HCK236  ·  WS049  ·  RESIDENCIA EN VENTA , DZITYA, MERIDA, YUC.  ·  Publicada
+022  NN-HCX113  ·  WS051  ·  Casas aún disponibles en privada | Gran San Pedro Cholul | Entrega Inmediata.  ·  Publicada
+023  NN-HCX170  ·  WS052  ·  Casa en privada | Temozón Norte en excelente ubicación.  ·  Publicada
+024  NN-HCX282  ·  WS053  ·  Departamentos de Lujo Disponibles y Penthouse de Lujo en Excelente ubicación. Diseño Exclusivo.  ·  Publicada
+025  NN-HCX298  ·  WS054  ·  Preventa Casa Equipada | Privada Temozon Norte  ·  Publicada
+026  NN-HCX462  ·  WS055  ·  Cas en Privada | Modelo Base |San Pedro Cholul | Xcanatun  ·  Publicada
+027  NN-HCY226  ·  WS056  ·  Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun  ·  Publicada
+028  NN-HCY240  ·  WS057  ·  Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun  ·  Publicada
+029  NN-HCY249  ·  WS058  ·  Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun  ·  Publicada
+030  NN-HCY592  ·  WS059  ·  Venta de Departamento | Montes de Ame, Mérida Yucatán  ·  Publicada
+031  NN-HDA181  ·  WS040  ·  Casa en Renta | Francisco de Montejo | Excelente Ubicación  ·  Publicada
+032  NN-HDA223  ·  WS060  ·  Departamento en Renta | Centro  ·  Publicada
+033  NN-HDP472  ·  WS068  ·  Terreno en renta Colonia Azcorra  ·  Publicada
+034  NN-HDS872  ·  WS070  ·  Casa en renta en Francisco de Montejo  ·  Publicada
+035  NN-HDW864  ·  WS071  ·  DEPARTAMENTO ESTUDIO EN RENTA,COLONIA PENSIONES.  ·  Publicada
+036  NN-HEB770  ·  WS072  ·  Excelente Casona en Venta | Mérida Yucatán, Colonia Jesús Carranza  ·  Publicada
+037  NN-HEG616  ·  WS073  ·  Venta de Villas Exclusivas en Temozón Norte, Mérida Yucatán  ·  Publicada
+038  NN-HEP979  ·  WS074  ·  CASA EN RENTA , FRACCIONAMIENTO CAUCEL  ·  Publicada
+039  NN-HGF366  ·  WS075  ·  GRAN CASA EN RENTA, CHICXULUB PUERTO YUCATÁN. EQUIPADA.  ·  Publicada
+040  NN-HGG368  ·  WS076  ·  Terreno en Caucel con Excelente ubicación. Monoambiente.  ·  Publicada
+041  NN-HGV163  ·  WS077  ·  Casa en Renta | Chicxulub Puerto a 3 cuadras de la playa  ·  Publicada
+042  NN-HGV200  ·  WS078  ·  Casa con piscina en Colonia Centro | Estilo Increíble  ·  Publicada
+043  NN-HGV847  ·  WS079  ·  Casa en Pensiones | Excelente ubicación  ·  Publicada
+044  NN-HGV881  ·  WS080  ·  Casa con piscina en Colonia Centro | Excelente ubicación | Muy bonitos acabados  ·  Publicada
+045  NN-HGZ367  ·  WS086  ·  Casa en Chicxulub Puerto a 3 cuadras de la playa  ·  Publicada
+046  NN-HHM800  ·  WS082  ·  Venta de Naves Industriales | Carretera Mérida–Cancún  ·  Publicada
+047  NN-HHR452  ·  WS083  ·  Casa con Piscina en Chicxulub Puerto  ·  Publicada
+048  NN-HHS203  ·  WS084  ·  Departamento en Altabrisa, Mérida, Yucatán  ·  Publicada
+049  NN-HHS220  ·  WS085  ·  Departamento en Altabrisa, Mérida, Yucatán  ·  Publicada
+050  NN-HIA330  ·  WS087  ·  LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH  ·  Publicada
+051  NN-HIA444  ·  WS088  ·  LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH  ·  Publicada
+052  NN-HIA489  ·  WS089  ·  Casa Exclusiva Estilo Mediterraneo.  ·  Publicada
+053  NN-HIA573  ·  WS090  ·  Casa en Altabrisa con Alberca en privada.  ·  Publicada
+054  NN-HIA588  ·  WS091  ·  Departamento en Montebello, Mérida. Equipado.  ·  Publicada
+055  NN-HIF247  ·  —  ·  CASA EN VENTA CONKAL, YUCATAN  ·  Publicada
+056  NN-HIF824  ·  WS016  ·  CASA EN RENTA FRACC. GRAN SAN PEDRO CHOLUL  ·  Publicada
+057  NN-HIV547  ·  WS093  ·  DEPARTAMENTOS EN RENTA EN CHUBURNA  ·  Publicada
+
+------------------------------------------------------------------------------
+
+[001] NN-HAB381  ·  Código interno: WS005
+     Título: DEPARTAMENTO ESTUDIO EN RENTA
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-06 00:00:00  ·  Días en estatus: 169
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-06 10:54:40  ·  Días asignada: 168
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: True
+     Precio: 8,000 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 50 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: 2025
+     Ubicación: Pensiones, Mérida, Yucatán
+     Dirección: 34 S/N  ·  CP: 97219  ·  Coordenadas: 20.999084187, -89.642193663
+     Etiquetas: —  ·  Fotos: 9
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/pensiones-id-nn-hab381
+     ID: c0475216-73ff-4767-97e6-019e9ddbb068
+
+[002] NN-HAG156  ·  Código interno: WS009
+     Título: RENTA DEPARTAMENTO HEROES
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-11 00:00:00  ·  Días en estatus: 164
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-11 10:35:46  ·  Días asignada: 163
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 4,300 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 25 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: -
+     Ubicación: Los Héroes, Mérida, Yucatán
+     Dirección: 130 S/N  ·  CP: 97306  ·  Coordenadas: 20.989044602, -89.538662105
+     Etiquetas: —  ·  Fotos: 5
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/los-heroes-id-nn-hag156
+     ID: 1be4d078-2482-4589-9bbc-019eb78a2cd7
+
+[003] NN-HAG163  ·  Código interno: WS007
+     Título: Departamento en renta en Los Héroes, Mérida, Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-11 00:00:00  ·  Días en estatus: 164
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-11 10:49:32  ·  Días asignada: 163
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 4,500 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 30 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: 2026
+     Ubicación: Los Héroes, Mérida, Yucatán
+     Dirección: 130 376  ·  CP: 97306  ·  Coordenadas: 20.9891255, -89.538319
+     Etiquetas: —  ·  Fotos: 7
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/los-heroes-id-nn-hag163
+     ID: d5eeb55f-57a5-440a-abe0-019eb796c78b
+
+[004] NN-HAG177  ·  Código interno: WS008
+     Título: Departamento en renta en Los Héroes, Mérida, Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-11 00:00:00  ·  Días en estatus: 164
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-11 11:19:34  ·  Días asignada: 163
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 4,300 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 30 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: -
+     Ubicación: Los Héroes, Mérida, Yucatán
+     Dirección: 130 A 736  ·  CP: 97306  ·  Coordenadas: 20.9959997, -89.5291746
+     Etiquetas: Apartada  ·  Fotos: 6
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/los-heroes-id-nn-hag177
+     ID: 609ea103-e3e6-40f3-a00e-019eb7b24736
+
+[005] NN-HAW945  ·  Código interno: WS010
+     Título: CASA EN RENTA PRIVADA ESMERALDA,Héroes, Mérida, Yuc
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-26 00:00:00  ·  Días en estatus: 149
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-26 17:14:39  ·  Días asignada: 148
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: True
+     Precio: 8,500 MXN Renta
+     Recámaras: 2  ·  Baños: 2  ·  Estacionamientos: 2
+     Construcción: 133 m²  ·  Terreno: 75 m²  ·  Niveles: 2  ·  Año: 2025
+     Ubicación: Punta Esmeralda, Mérida, Yucatán
+     Dirección: Calle 131 926  ·  CP: 97306  ·  Coordenadas: 20.986725243, -89.551298122
+     Etiquetas: —  ·  Fotos: 9
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/punta-esmeralda-id-nn-haw945
+     ID: cebc4752-cccc-4b34-8c32-019f0636bfc6
+
+[006] NN-HAX002  ·  Código interno: WS028
+     Título: DEPARTAMENTO EN RENTA CHICXULUB,YUC.
+     Estatus: Publicada  ·  Fecha estatus: 2026-06-26 00:00:00  ·  Días en estatus: 149
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-06-26 18:56:56  ·  Días asignada: 148
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: True
+     Precio: 1,100 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 65 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: 23 A S/N  ·  CP: 97330  ·  Coordenadas: 21.290604867, -89.622530337
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hax002
+     ID: 5df118fc-e8bd-4482-81d6-019f06946597
+
+[007] NN-HCH960  ·  Código interno: WS029
+     Título: DEPARTAMENTO EN RENTA CHICXULUB PUERTO
+     Estatus: Publicada  ·  Fecha estatus: 2026-09-18 00:00:00  ·  Días en estatus: 65
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-17 13:46:35  ·  Días asignada: 127
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 8,500 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 50 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: S/C S/N  ·  CP: 97330  ·  Coordenadas: 21.2930955, -89.6136226
+     Etiquetas: —  ·  Fotos: 8
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hch960
+     ID: 0075a210-e93f-4cee-835f-019f719dcfe3
+
+[008] NN-HCH974  ·  Código interno: WS025
+     Título: DEPARTAMENTO EN RENTA VERGEL II
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-05 00:00:00  ·  Días en estatus: 48
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-17 13:57:10  ·  Días asignada: 127
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 5,500 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 50 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: -
+     Ubicación: Vergel II, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97173  ·  Coordenadas: 20.9516494, -89.5839473
+     Etiquetas: —  ·  Fotos: 8
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/vergel-ii-id-nn-hch974
+     ID: 7e5ede5c-8e5c-46eb-aa7d-019f71a78235
+
+[009] NN-HCJ343  ·  Código interno: WS036
+     Título: Townhouse en venta al norte de Mérida | Villas del Conde | Dzitya
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-21 00:00:00  ·  Días en estatus: 124
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-21 18:32:16  ·  Días asignada: 123
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 3,100,000 MXN Venta
+     Recámaras: 2  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 182.44 m²  ·  Terreno: 75.6 m²  ·  Niveles: 3  ·  Año: -
+     Ubicación: Dzitya, Mérida, Yucatán
+     Dirección: Dzitya S/N  ·  CP: 97302  ·  Coordenadas: 21.0483333, -89.6780555
+     Etiquetas: —  ·  Fotos: 8
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/dzitya-id-nn-hcj343
+     ID: d306489e-d32c-4f15-b220-019f873ccda6
+
+[010] NN-HCJ475  ·  Código interno: WS037
+     Título: Terreno en Venta en Entreparques | Tixcuytun
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-23 00:00:00  ·  Días en estatus: 30
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 10:35:37  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 1,100,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 358 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Tixcuytun, Mérida, Yucatán
+     Dirección: Tixcuytun S/N  ·  CP: 97305  ·  Coordenadas: 21.068634, -89.569516
+     Etiquetas: —  ·  Fotos: 5
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/merida/tixcuytun-id-nn-hcj475
+     ID: d7a3ed8d-c03b-4d6e-b297-019f8aaec809
+
+[011] NN-HCJ482  ·  Código interno: WS038
+     Título: Venta de Casa en Residencial | Mérida Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 10:42:42  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,380,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 3
+     Construcción: 270 m²  ·  Terreno: 300 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: S/C S/N  ·  CP: 97345  ·  Coordenadas: 21.072630326, -89.519359385
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/conkal/conkal-id-nn-hcj482
+     ID: 2c40cbee-f245-4497-bf83-019f8ab541d8
+
+[012] NN-HCJ497  ·  Código interno: WS039
+     Título: Terreno en Venta en Residencial KANAN, Conkal
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 10:58:53  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 700,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 318 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: S/C S/N  ·  CP: 97345  ·  Coordenadas: 21.072630326, -89.519359385
+     Etiquetas: —  ·  Fotos: 11
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/conkal/conkal-id-nn-hcj497
+     ID: 076541fb-2aa3-4559-ba73-019f8ac412b3
+
+[013] NN-HCJ512  ·  Código interno: WS041
+     Título: Excelente terreno en esquina en Altabrisa, Mérida Yucatán.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 11:12:13  ·  Días asignada: 122
+     Categoría: Comercial  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 6,700,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 554.75 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Altabrisa, Mérida, Yucatán
+     Dirección: Altabrisa S/N  ·  CP: 97130  ·  Coordenadas: 21.0184155, -89.5850532
+     Etiquetas: —  ·  Fotos: 3
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/merida/altabrisa-id-nn-hcj512
+     ID: c23d3bcf-8e6f-4503-a61c-019f8ad047a0
+
+[014] NN-HCJ545  ·  Código interno: WS042
+     Título: Casa nueva en venta en fraccionamiento Dzitya Mérida, Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 11:53:45  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,190,000 MXN Venta
+     Recámaras: 2  ·  Baños: 2  ·  Estacionamientos: 2
+     Construcción: 90 m²  ·  Terreno: 160 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Dzitya, Mérida, Yucatán
+     Dirección: Dzitya S/N  ·  CP: 97302  ·  Coordenadas: 21.052685966, -89.661847527
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/dzitya-id-nn-hcj545
+     ID: 8cb7bd5d-059a-4c55-a2d8-019f8af64dd6
+
+[015] NN-HCJ561  ·  Código interno: WS043
+     Título: CASA EN DZITYÁ ENTREGA - INMEDIATA. EXCELENTE UBICACION.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 12:07:08  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,484,075 MXN Venta
+     Recámaras: 2  ·  Baños: 2  ·  Estacionamientos: 2
+     Construcción: 108.22 m²  ·  Terreno: 160 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Dzitya, Mérida, Yucatán
+     Dirección: Dzitya S/N  ·  CP: 97302  ·  Coordenadas: 21.052685966, -89.661847527
+     Etiquetas: —  ·  Fotos: 18
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/dzitya-id-nn-hcj561
+     ID: 3d8ade3b-ae23-4011-b290-019f8b029078
+
+[016] NN-HCJ580  ·  Código interno: WS044
+     Título: RESIDENCIA DZITYA ENTREGA INMEDIATA
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 12:21:14  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,844,000 MXN Venta
+     Recámaras: 3  ·  Baños: 3  ·  Estacionamientos: 2
+     Construcción: 126.81 m²  ·  Terreno: 175.74 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Dzitya, Mérida, Yucatán
+     Dirección: Dzitya S/N  ·  CP: 97302  ·  Coordenadas: 21.052685966, -89.661847527
+     Etiquetas: —  ·  Fotos: 18
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/dzitya-id-nn-hcj580
+     ID: 5c18920a-6934-4f18-b1d1-019f8b0f78f6
+
+[017] NN-HCK019  ·  Código interno: WS045
+     Título: Terrenos en Conkal - Por Fracciones
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 18:44:09  ·  Días asignada: 122
+     Categoría: Comercial  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 870,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 542.73 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: S/C S/N  ·  CP: 97345  ·  Coordenadas: 21.072630326, -89.519359385
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/conkal/conkal-id-nn-hck019
+     ID: d4789843-099b-41cd-915c-019f8c6e0a77
+
+[018] NN-HCK024  ·  Código interno: WS046
+     Título: Casa en Venta pensiones por el Niplito de Tanlum, Mérida, Yucatán.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 18:57:53  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 3,400,000 MXN Venta
+     Recámaras: 4  ·  Baños: 3  ·  Estacionamientos: 2
+     Construcción: 288.44 m²  ·  Terreno: 173.5 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Pensiones, Mérida, Yucatán
+     Dirección: Pensiones S/N  ·  CP: 97219  ·  Coordenadas: 20.998423, -89.6379906
+     Etiquetas: —  ·  Fotos: 25
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/pensiones-id-nn-hck024
+     ID: f0fe9dce-2593-4450-a91a-019f8c7a9e43
+
+[019] NN-HCK070  ·  Código interno: WS047
+     Título: En venta Residencia en privada, Praderas del Mayab.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-22 00:00:00  ·  Días en estatus: 123
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-22 19:58:52  ·  Días asignada: 122
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 3,750,000 MXN Venta
+     Recámaras: 3  ·  Baños: 3  ·  Estacionamientos: 2
+     Construcción: 240 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: Conkal S/N  ·  CP: 97345  ·  Coordenadas: 21.072630326, -89.519359385
+     Etiquetas: —  ·  Fotos: 15
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/conkal/conkal-id-nn-hck070
+     ID: 205378f8-f5ea-4622-aeb9-019f8cb27188
+
+[020] NN-HCK169  ·  Código interno: WS050
+     Título: En Venta Casa con Piscina, en Montes de Amé
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-23 00:00:00  ·  Días en estatus: 122
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-23 10:45:47  ·  Días asignada: 121
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 7,500,000 MXN Venta
+     Recámaras: 4  ·  Baños: 4  ·  Estacionamientos: 5
+     Construcción: 490 m²  ·  Terreno: 720 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Montes de Ame, Mérida, Yucatán
+     Dirección: Calle 81 S/N  ·  CP: 97115  ·  Coordenadas: 21.0307114, -89.6181018
+     Etiquetas: —  ·  Fotos: 27
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/montes-de-ame-id-nn-hck169
+     ID: 5efd2013-07c3-4117-ac45-019f8fde721e
+
+[021] NN-HCK236  ·  Código interno: WS049
+     Título: RESIDENCIA EN VENTA , DZITYA, MERIDA, YUC.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-23 00:00:00  ·  Días en estatus: 122
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-23 11:52:20  ·  Días asignada: 121
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,075,000 MXN Venta
+     Recámaras: 3  ·  Baños: 3  ·  Estacionamientos: 4
+     Construcción: 216 m²  ·  Terreno: 240 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Dzitya, Mérida, Yucatán
+     Dirección: Dzitya S/N  ·  CP: 97302  ·  Coordenadas: 21.052685966, -89.661847527
+     Etiquetas: —  ·  Fotos: 22
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/dzitya-id-nn-hck236
+     ID: 9a875019-50df-43f3-bbab-019f901b5e01
+
+[022] NN-HCX113  ·  Código interno: WS051
+     Título: Casas aún disponibles en privada | Gran San Pedro Cholul | Entrega Inmediata.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-27 00:00:00  ·  Días en estatus: 118
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-27 18:13:57  ·  Días asignada: 117
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,509,000 MXN Venta
+     Recámaras: 4  ·  Baños: 6  ·  Estacionamientos: 2
+     Construcción: 289.22 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Cholul, Mérida, Yucatán
+     Dirección: Cholul S/N  ·  CP: 97305  ·  Coordenadas: 21.041502242, -89.558632016
+     Etiquetas: —  ·  Fotos: 21
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/cholul-id-nn-hcx113
+     ID: ce098eba-c8fe-4e10-91bd-019fa6123151
+
+[023] NN-HCX170  ·  Código interno: WS052
+     Título: Casa en privada | Temozón Norte en excelente ubicación.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-27 00:00:00  ·  Días en estatus: 118
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-27 20:13:16  ·  Días asignada: 117
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 6,200,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 249.5 m²  ·  Terreno: 289.78 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Temozon Norte, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97302  ·  Coordenadas: 21.065453075, -89.596285807
+     Etiquetas: —  ·  Fotos: 21
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/temozon-norte-id-nn-hcx170
+     ID: 0e749e75-4f24-44a8-94aa-019fa67f6d56
+
+[024] NN-HCX282  ·  Código interno: WS053
+     Título: Departamentos de Lujo Disponibles y Penthouse de Lujo en Excelente ubicación. Diseño Exclusivo.
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-27 00:00:00  ·  Días en estatus: 118
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-27 21:32:07  ·  Días asignada: 117
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,970,000 MXN Venta
+     Recámaras: 1  ·  Baños: 2  ·  Estacionamientos: 1
+     Construcción: 77 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: Cholul, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97305  ·  Coordenadas: 21.041502242, -89.558632016
+     Etiquetas: —  ·  Fotos: 22
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-venta/yucatan/merida/cholul-id-nn-hcx282
+     ID: 25a908f4-e187-4789-b0e0-019fa6c79dc1
+
+[025] NN-HCX298  ·  Código interno: WS054
+     Título: Preventa Casa Equipada | Privada Temozon Norte
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-27 00:00:00  ·  Días en estatus: 118
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-27 21:48:32  ·  Días asignada: 117
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 6,800,000 MXN Venta
+     Recámaras: 3  ·  Baños: 5  ·  Estacionamientos: 3
+     Construcción: 278 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Temozon Norte, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97302  ·  Coordenadas: 21.065453075, -89.596285807
+     Etiquetas: —  ·  Fotos: 30
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/temozon-norte-id-nn-hcx298
+     ID: 751fd8e7-9468-4e65-ad20-019fa6d6a394
+
+[026] NN-HCX462  ·  Código interno: WS055
+     Título: Cas en Privada | Modelo Base |San Pedro Cholul | Xcanatun
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-28 00:00:00  ·  Días en estatus: 117
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-28 12:08:21  ·  Días asignada: 116
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,600,000 MXN Venta
+     Recámaras: 4  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 183 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Xcanatún, Mérida, Yucatán
+     Dirección: Xcanatun S/N  ·  CP: 97302  ·  Coordenadas: 21.083628774, -89.64065551
+     Etiquetas: —  ·  Fotos: 30
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/xcanatun-id-nn-hcx462
+     ID: 9d7ede20-9fd4-40e1-8f23-019fa9e9d321
+
+[027] NN-HCY226  ·  Código interno: WS056
+     Título: Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-28 00:00:00  ·  Días en estatus: 117
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-28 12:53:58  ·  Días asignada: 116
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,800,000 MXN Venta
+     Recámaras: 4  ·  Baños: 5  ·  Estacionamientos: 2
+     Construcción: 226 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Xcanatún, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97302  ·  Coordenadas: 21.083628774, -89.64065551
+     Etiquetas: —  ·  Fotos: 30
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/xcanatun-id-nn-hcy226
+     ID: d36b53d6-44d2-4914-8b6c-019faa139666
+
+[028] NN-HCY240  ·  Código interno: WS057
+     Título: Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-28 00:00:00  ·  Días en estatus: 117
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-28 13:08:40  ·  Días asignada: 116
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 5,100,000 MXN Venta
+     Recámaras: 4  ·  Baños: 5  ·  Estacionamientos: 2
+     Construcción: 226 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Xcanatún, Mérida, Yucatán
+     Dirección: Xcanatun S/N  ·  CP: 97302  ·  Coordenadas: 21.083628774, -89.64065551
+     Etiquetas: —  ·  Fotos: 33
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/xcanatun-id-nn-hcy240
+     ID: f59e1c21-ce79-4b5b-b659-019faa210c23
+
+[029] NN-HCY249  ·  Código interno: WS058
+     Título: Casa en Privada | Modelo Exclusivo | San Pedro Cholul | Xcanatun
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-28 00:00:00  ·  Días en estatus: 117
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-28 13:16:28  ·  Días asignada: 116
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 5,250,000 MXN Venta
+     Recámaras: 4  ·  Baños: 5  ·  Estacionamientos: 2
+     Construcción: 233 m²  ·  Terreno: 300 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Xcanatún, Mérida, Yucatán
+     Dirección: Xcanatun S/N  ·  CP: 97302  ·  Coordenadas: 21.083628774, -89.64065551
+     Etiquetas: —  ·  Fotos: 29
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/xcanatun-id-nn-hcy249
+     ID: d45c1983-2624-4d4f-b9bb-019faa2831ac
+
+[030] NN-HCY592  ·  Código interno: WS059
+     Título: Venta de Departamento | Montes de Ame, Mérida Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-29 00:00:00  ·  Días en estatus: 116
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-29 09:19:38  ·  Días asignada: 115
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,690,000 MXN Venta
+     Recámaras: 2  ·  Baños: 2  ·  Estacionamientos: 1
+     Construcción: 98 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: 2023
+     Ubicación: Montes de Ame, Mérida, Yucatán
+     Dirección: Montes de Ame S/N  ·  CP: 97115  ·  Coordenadas: 21.032474016, -89.61746719
+     Etiquetas: —  ·  Fotos: 22
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-venta/yucatan/merida/montes-de-ame-id-nn-hcy592
+     ID: 28b0c7a4-fdc8-40fe-8251-019fae75b87f
+
+[031] NN-HDA181  ·  Código interno: WS040
+     Título: Casa en Renta | Francisco de Montejo | Excelente Ubicación
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-30 00:00:00  ·  Días en estatus: 115
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-30 17:35:47  ·  Días asignada: 114
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 16,000 MXN Renta
+     Recámaras: 4  ·  Baños: 3  ·  Estacionamientos: 2
+     Construcción: 170 m²  ·  Terreno: 164 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Francisco de Montejo II, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97203  ·  Coordenadas: 21.0412065, -89.6475216
+     Etiquetas: —  ·  Fotos: 18
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/francisco-de-montejo-ii-id-nn-hda181
+     ID: 4d6d03c8-9247-4475-a902-019fb56251e9
+
+[032] NN-HDA223  ·  Código interno: WS060
+     Título: Departamento en Renta | Centro
+     Estatus: Publicada  ·  Fecha estatus: 2026-07-30 00:00:00  ·  Días en estatus: 115
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-07-30 18:56:29  ·  Días asignada: 114
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 7,500 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 72 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: Merida Centro, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97000  ·  Coordenadas: 20.975737661, -89.639096385
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/merida-centro-id-nn-hda223
+     ID: ffd73955-0dbd-4684-a915-019fb5ac351c
+
+[033] NN-HDP472  ·  Código interno: WS068
+     Título: Terreno en renta Colonia Azcorra
+     Estatus: Publicada  ·  Fecha estatus: 2026-08-12 00:00:00  ·  Días en estatus: 102
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-08-12 16:39:42  ·  Días asignada: 101
+     Categoría: Comercial  ·  Tipo: Terreno  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 20,000 MXN Renta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 400 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Azcorra, Mérida, Yucatán
+     Dirección: 24 600  ·  CP: 97177  ·  Coordenadas: 20.951694, -89.6027948
+     Etiquetas: —  ·  Fotos: 6
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-renta/yucatan/merida/azcorra-id-nn-hdp472
+     ID: eb766b44-3d56-4699-b6a8-019ff821a627
+
+[034] NN-HDS872  ·  Código interno: WS070
+     Título: Casa en renta en Francisco de Montejo
+     Estatus: Publicada  ·  Fecha estatus: 2026-08-16 00:00:00  ·  Días en estatus: 98
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-08-15 14:32:44  ·  Días asignada: 98
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 9,000 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 2
+     Construcción: 162 m²  ·  Terreno: 73 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Francisco de Montejo, Mérida, Yucatán
+     Dirección: S/C S/N  ·  CP: 97203  ·  Coordenadas: 21.0307721, -89.6463452
+     Etiquetas: —  ·  Fotos: 9
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/francisco-de-montejo-id-nn-hds872
+     ID: f555da21-b57c-4f9f-9711-01a007207b40
+
+[035] NN-HDW864  ·  Código interno: WS071
+     Título: DEPARTAMENTO ESTUDIO EN RENTA,COLONIA PENSIONES.
+     Estatus: Publicada  ·  Fecha estatus: 2026-08-22 00:00:00  ·  Días en estatus: 92
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-08-21 17:37:51  ·  Días asignada: 92
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: True
+     Precio: 9,000 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 50 m²  ·  Terreno:   ·  Niveles: 0  ·  Año: 2025
+     Ubicación: Residencial Pensiones I y II, Mérida, Yucatán
+     Dirección: 34 S/N  ·  CP: 97217  ·  Coordenadas: 20.9965034, -89.6498742
+     Etiquetas: —  ·  Fotos: 13
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/residencial-pensiones-i-y-ii-id-nn-hdw864
+     ID: b45a9027-db52-4343-aa8e-01a026b01df4
+
+[036] NN-HEB770  ·  Código interno: WS072
+     Título: Excelente Casona en Venta | Mérida Yucatán, Colonia Jesús Carranza
+     Estatus: Publicada  ·  Fecha estatus: 2026-08-27 00:00:00  ·  Días en estatus: 87
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-08-27 17:00:23  ·  Días asignada: 86
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 8,500,000 MXN Venta
+     Recámaras: 4  ·  Baños: 2  ·  Estacionamientos: 3
+     Construcción: 447 m²  ·  Terreno: 1,328 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Jesus Carranza, Mérida, Yucatán
+     Dirección: Calle 35 S/N  ·  CP: 97109  ·  Coordenadas: 20.982939, -89.609805
+     Etiquetas: —  ·  Fotos: 14
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/jesus-carranza-id-nn-heb770
+     ID: 0ffa8bda-396f-4c60-9ff6-01a04573f9fb
+
+[037] NN-HEG616  ·  Código interno: WS073
+     Título: Venta de Villas Exclusivas en Temozón Norte, Mérida Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-09-02 00:00:00  ·  Días en estatus: 81
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-09-02 11:50:49  ·  Días asignada: 80
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,295,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 
+     Construcción: 263.89 m²  ·  Terreno: 130 m²  ·  Niveles: 3  ·  Año: 2026
+     Ubicación: Temozon Norte, Mérida, Yucatán
+     Dirección: Calle 11 S/N  ·  CP: 97302  ·  Coordenadas: 21.0709316, -89.595788
+     Etiquetas: —  ·  Fotos: 11
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/temozon-norte-id-nn-heg616
+     ID: 0a4b02aa-a8e7-46c4-a5a1-01a0633eb885
+
+[038] NN-HEP979  ·  Código interno: WS074
+     Título: CASA EN RENTA , FRACCIONAMIENTO CAUCEL
+     Estatus: Publicada  ·  Fecha estatus: 2026-09-08 00:00:00  ·  Días en estatus: 75
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-09-08 13:21:10  ·  Días asignada: 74
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 6,900 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 2
+     Construcción: 75 m²  ·  Terreno: 200 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Caucel, Mérida, Yucatán
+     Dirección: Calle 91 S/N  ·  CP: 97314  ·  Coordenadas: 20.9886529, -89.7130677
+     Etiquetas: —  ·  Fotos: 10
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/caucel-id-nn-hep979
+     ID: 1d60af43-07cb-4d60-a278-01a0827798cf
+
+[039] NN-HGF366  ·  Código interno: WS075
+     Título: GRAN CASA EN RENTA, CHICXULUB PUERTO YUCATÁN. EQUIPADA.
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-03 00:00:00  ·  Días en estatus: 50
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-03 18:35:32  ·  Días asignada: 49
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 26,000 MXN Renta
+     Recámaras: 3  ·  Baños: 2  ·  Estacionamientos: 2
+     Construcción: 120 m²  ·  Terreno: 360 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: Chicxulub S/N  ·  CP: 97330  ·  Coordenadas: 21.300345, -89.5674483
+     Etiquetas: —  ·  Fotos: 20
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hgf366
+     ID: a31ec268-06cd-447b-b6e5-01a1045660ca
+
+[040] NN-HGG368  ·  Código interno: WS076
+     Título: Terreno en Caucel con Excelente ubicación. Monoambiente.
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-05 00:00:00  ·  Días en estatus: 48
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-05 16:13:45  ·  Días asignada: 47
+     Categoría: Habitacional  ·  Tipo: Terreno  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 6,500 MXN Renta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 320 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Caucel, Mérida, Yucatán
+     Dirección: calle 77 S/N  ·  CP: 97314  ·  Coordenadas: 20.9939798, -89.7244019
+     Etiquetas: —  ·  Fotos: 4
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-renta/yucatan/merida/caucel-id-nn-hgg368
+     ID: d1912470-19d3-41e5-bdd5-01a10e214d1e
+
+[041] NN-HGV163  ·  Código interno: WS077
+     Título: Casa en Renta | Chicxulub Puerto a 3 cuadras de la playa
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-15 00:00:00  ·  Días en estatus: 38
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-14 17:14:40  ·  Días asignada: 38
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 20,000 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 1
+     Construcción: 131.73 m²  ·  Terreno: 81.56 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: Chicxulub S/N  ·  CP: 97330  ·  Coordenadas: 21.300345, -89.5674483
+     Etiquetas: —  ·  Fotos: 11
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hgv163
+     ID: d1257450-87ef-4dd7-9e75-01a13cb24cd5
+
+[042] NN-HGV200  ·  Código interno: WS078
+     Título: Casa con piscina en Colonia Centro | Estilo Increíble
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-23 00:00:00  ·  Días en estatus: 30
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-14 18:02:57  ·  Días asignada: 38
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 23,000 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 1
+     Construcción: 113 m²  ·  Terreno: 222 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Merida Centro, Mérida, Yucatán
+     Dirección: Centro S/N  ·  CP: 97000  ·  Coordenadas: 20.965072272, -89.631929548
+     Etiquetas: —  ·  Fotos: 35
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/merida-centro-id-nn-hgv200
+     ID: c9481362-9846-4bb0-b38e-01a13cde83e2
+
+[043] NN-HGV847  ·  Código interno: WS079
+     Título: Casa en Pensiones | Excelente ubicación
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-15 00:00:00  ·  Días en estatus: 38
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-15 14:47:26  ·  Días asignada: 37
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 12,000 MXN Renta
+     Recámaras: 1  ·  Baños: 2  ·  Estacionamientos: 2
+     Construcción: 75 m²  ·  Terreno: 100 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Pensiones, Mérida, Yucatán
+     Dirección: Calle 32 S/N  ·  CP: 97219  ·  Coordenadas: 20.9994644, -89.6404628
+     Etiquetas: —  ·  Fotos: 12
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/pensiones-id-nn-hgv847
+     ID: 92878aab-b63b-4dca-be1c-01a14151df83
+
+[044] NN-HGV881  ·  Código interno: WS080
+     Título: Casa con piscina en Colonia Centro | Excelente ubicación | Muy bonitos acabados
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-15 00:00:00  ·  Días en estatus: 38
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-15 15:51:21  ·  Días asignada: 37
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 10,000 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 100 m²  ·  Terreno: 150 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Merida Centro, Mérida, Yucatán
+     Dirección: CALLE 50 S/N  ·  CP: 97000  ·  Coordenadas: 20.9681469, -89.6298724
+     Etiquetas: —  ·  Fotos: 13
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/merida-centro-id-nn-hgv881
+     ID: 14378a83-6d78-4c25-b768-01a1418c63b1
+
+[045] NN-HGZ367  ·  Código interno: WS086
+     Título: Casa en Chicxulub Puerto a 3 cuadras de la playa
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-16 00:00:00  ·  Días en estatus: 37
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-16 13:24:04  ·  Días asignada: 36
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 15,000 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 
+     Construcción: 342 m²  ·  Terreno: 114 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: Chicxulub Puerto S/N  ·  CP: 97330  ·  Coordenadas: 21.2930955, -89.6136226
+     Etiquetas: —  ·  Fotos: 15
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hgz367
+     ID: 48b9c0c8-ef5c-4ce2-960b-01a1462be59b
+
+[046] NN-HHM800  ·  Código interno: WS082
+     Título: Venta de Naves Industriales | Carretera Mérida–Cancún
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-21 00:00:00  ·  Días en estatus: 32
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-21 16:36:18  ·  Días asignada: 31
+     Categoría: Industrial  ·  Tipo: Nave  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 8,200,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción: 423.2 m²  ·  Terreno: 669 m²  ·  Niveles: 1  ·  Año: 2026
+     Ubicación: Teya, Kanasín, Yucatán
+     Dirección: Carretera Mérida-Cancún S/N  ·  CP: 97374  ·  Coordenadas: 20.9367396, -89.5327779
+     Etiquetas: —  ·  Fotos: 26
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/nave-en-venta/yucatan/kanasin/teya-id-nn-hhm800
+     ID: 55fe35d6-5860-4a3f-91f7-01a1609bb1de
+
+[047] NN-HHR452  ·  Código interno: WS083
+     Título: Casa con Piscina en Chicxulub Puerto
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-26 00:00:00  ·  Días en estatus: 27
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-26 19:26:48  ·  Días asignada: 26
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 25,000 MXN Renta
+     Recámaras: 4  ·  Baños: 4  ·  Estacionamientos: 4
+     Construcción: 120 m²  ·  Terreno: 360 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Chicxulub Puerto, Progreso, Yucatán
+     Dirección: calle 50 S/N  ·  CP: 97330  ·  Coordenadas: 21.2846566, -89.6478545
+     Etiquetas: —  ·  Fotos: 17
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/progreso/chicxulub-puerto-id-nn-hhr452
+     ID: 2cfbb8d1-aa46-4d74-acfa-01a17920ae11
+
+[048] NN-HHS203  ·  Código interno: WS084
+     Título: Departamento en Altabrisa, Mérida, Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-26 00:00:00  ·  Días en estatus: 27
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-26 19:12:55  ·  Días asignada: 26
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 7,000 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 1
+     Construcción: 40 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: Altabrisa, Mérida, Yucatán
+     Dirección: Calle San Miguel S/N  ·  CP: 97130  ·  Coordenadas: 21.016652, -89.5837732
+     Etiquetas: —  ·  Fotos: 8
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/altabrisa-id-nn-hhs203
+     ID: 22f9a5f7-b521-454c-8619-01a17aeae12a
+
+[049] NN-HHS220  ·  Código interno: WS085
+     Título: Departamento en Altabrisa, Mérida, Yucatán
+     Estatus: Publicada  ·  Fecha estatus: 2026-10-26 00:00:00  ·  Días en estatus: 27
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-10-26 19:49:36  ·  Días asignada: 26
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 13,000 MXN Renta
+     Recámaras: 3  ·  Baños: 3  ·  Estacionamientos: 1
+     Construcción: 180 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: Altabrisa, Mérida, Yucatán
+     Dirección: Calle San Miguel II S/N  ·  CP: 97130  ·  Coordenadas: 20.9654504, -89.676403
+     Etiquetas: —  ·  Fotos: 17
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/altabrisa-id-nn-hhs220
+     ID: 8bdfbfb6-08b8-4377-8506-01a17b0c75d0
+
+[050] NN-HIA330  ·  Código interno: WS087
+     Título: LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-04 00:00:00  ·  Días en estatus: 18
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-04 13:08:40  ·  Días asignada: 17
+     Categoría: Habitacional  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 1,200,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 300 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Sitpach, Mérida, Yucatán
+     Dirección: Calle 20 S/N  ·  CP: 97306  ·  Coordenadas: , 
+     Etiquetas: —  ·  Fotos: 14
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/merida/sitpach-id-nn-hia330
+     ID: 161b7e9f-3390-4376-b8c1-01a1a7f69f74
+
+[051] NN-HIA444  ·  Código interno: WS088
+     Título: LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-04 00:00:00  ·  Días en estatus: 18
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-04 15:12:42  ·  Días asignada: 17
+     Categoría: Habitacional  ·  Tipo: Terreno  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 2,100,000 MXN Venta
+     Recámaras:   ·  Baños:   ·  Estacionamientos: 
+     Construcción:   ·  Terreno: 525 m²  ·  Niveles: 0  ·  Año: -
+     Ubicación: Sitpach, Mérida, Yucatán
+     Dirección: Calle 20 S/N  ·  CP: 97306  ·  Coordenadas: , 
+     Etiquetas: —  ·  Fotos: 14
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/terreno-en-venta/yucatan/merida/sitpach-id-nn-hia444
+     ID: a47c8721-d569-49e5-b45e-01a1a8682ea4
+
+[052] NN-HIA489  ·  Código interno: WS089
+     Título: Casa Exclusiva Estilo Mediterraneo.
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-04 00:00:00  ·  Días en estatus: 18
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-04 15:31:59  ·  Días asignada: 17
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 7,000,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 232 m²  ·  Terreno: 531 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: Sitpach, Mérida, Yucatán
+     Dirección: Calle 23A S/N  ·  CP: 97306  ·  Coordenadas: 21.0405647, -89.5538837
+     Etiquetas: —  ·  Fotos: 26
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/merida/sitpach-id-nn-hia489
+     ID: c8d97a9b-d1e3-48b9-9817-01a1a879d91a
+
+[053] NN-HIA573  ·  Código interno: WS090
+     Título: Casa en Altabrisa con Alberca en privada.
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-04 00:00:00  ·  Días en estatus: 18
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-04 15:57:06  ·  Días asignada: 17
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 4,500,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 262 m²  ·  Terreno: 309 m²  ·  Niveles: 2  ·  Año: -
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: Calle Conkal S/N  ·  CP: 97345  ·  Coordenadas: 21.0862422, -89.5198391
+     Etiquetas: —  ·  Fotos: 14
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/conkal/conkal-id-nn-hia573
+     ID: 341ae1c4-8b61-4886-8cc4-01a1a890d6ea
+
+[054] NN-HIA588  ·  Código interno: WS091
+     Título: Departamento en Montebello, Mérida. Equipado.
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-04 00:00:00  ·  Días en estatus: 18
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-04 16:13:43  ·  Días asignada: 17
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 3,400,000 MXN Venta
+     Recámaras: 2  ·  Baños: 2  ·  Estacionamientos: 1
+     Construcción: 82 m²  ·  Terreno:   ·  Niveles: 2  ·  Año: -
+     Ubicación: Montebello, Mérida, Yucatán
+     Dirección: Calle 27 S/N  ·  CP: 97113  ·  Coordenadas: 21.0293048, -89.5973995
+     Etiquetas: —  ·  Fotos: 20
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-venta/yucatan/merida/montebello-id-nn-hia588
+     ID: b5c8e133-102a-4425-bbaf-01a1a8a00a8e
+
+[055] NN-HIF247  ·  Código interno: —
+     Título: CASA EN VENTA CONKAL, YUCATAN
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-06 00:00:00  ·  Días en estatus: 16
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-06 11:57:38  ·  Días asignada: 15
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Venta  ·  Exclusiva: False
+     Precio: 3,100,000 MXN Venta
+     Recámaras: 3  ·  Baños: 4  ·  Estacionamientos: 2
+     Construcción: 153 m²  ·  Terreno: 208 m²  ·  Niveles: 2  ·  Año: 2026
+     Ubicación: Conkal, Conkal, Yucatán
+     Dirección: Calle Conkal S/N  ·  CP: 97345  ·  Coordenadas: 21.072630326, -89.519359385
+     Etiquetas: —  ·  Fotos: 8
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-venta/yucatan/conkal/conkal-id-nn-hif247
+     ID: 5e58cef9-0be0-4367-b67c-01a1b202510b
+
+[056] NN-HIF824  ·  Código interno: WS016
+     Título: CASA EN RENTA FRACC. GRAN SAN PEDRO CHOLUL
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-08 00:00:00  ·  Días en estatus: 14
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-08 11:12:32  ·  Días asignada: 13
+     Categoría: Habitacional  ·  Tipo: Casa  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 8,500 MXN Renta
+     Recámaras: 2  ·  Baños: 1  ·  Estacionamientos: 2
+     Construcción: 69.3 m²  ·  Terreno: 160 m²  ·  Niveles: 1  ·  Año: -
+     Ubicación: San Pedro Cholul, Mérida, Yucatán
+     Dirección: Calle 39 S/N  ·  CP: 97138  ·  Coordenadas: 20.9841441, -89.5817765
+     Etiquetas: —  ·  Fotos: 11
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/casa-en-renta/yucatan/merida/san-pedro-cholul-id-nn-hif824
+     ID: 27610e76-1327-47e7-a738-01a1bc25c010
+
+[057] NN-HIV547  ·  Código interno: WS093
+     Título: DEPARTAMENTOS EN RENTA EN CHUBURNA
+     Estatus: Publicada  ·  Fecha estatus: 2026-11-21 00:00:00  ·  Días en estatus: 1
+     Responsable: Wendy Guadalupe Sanchez Villalobos  ·  ID: 6e7101de-cd98-47e8-8c8d-0198b878eadd  ·  Asignada: 2026-11-21 08:59:53  ·  Días asignada: 0
+     Categoría: Habitacional  ·  Tipo: Departamento  ·  Operación: Renta  ·  Exclusiva: False
+     Precio: 5,000 MXN Renta
+     Recámaras: 1  ·  Baños: 1  ·  Estacionamientos: 1
+     Construcción: 45 m²  ·  Terreno:   ·  Niveles: 1  ·  Año: -
+     Ubicación: San Pedro Uxmal, Mérida, Yucatán
+     Dirección: Calle 17 S/N  ·  CP: 97203  ·  Coordenadas: 21.0157422, -89.6463407
+     Etiquetas: —  ·  Fotos: 14
+     URL sitio: https://puntoinmobiliariomid.nocnok.com/propiedad/departamento-en-renta/yucatan/merida/san-pedro-uxmal-id-nn-hiv547
+     ID: 3840a266-e84b-4328-ac44-01a1fe9ef7a8
+

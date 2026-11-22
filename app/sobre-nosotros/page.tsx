@@ -10,7 +10,7 @@ import Link from "next/link"
 import {
   ArrowRight,
   Award,
-  ClipboardList,
+  CheckCircle2,
   Handshake,
   Home,
   KeyRound,
@@ -41,6 +41,7 @@ const staggerContainer = {
 }
 
 const s = dict.sobre
+const e = dict.expertise
 
 const servicios = [
   { icon: Home, label: s.servicioCompra },
@@ -52,28 +53,28 @@ const servicios = [
 
 const razones = [
   {
-    icon: Award,
-    image: "https://assets.prebuiltui.com/components/blog-sections/blogImg_1.png",
-    tag: s.razon1Tag,
-    note: s.razon1Note,
-    title: s.razon1Title,
-    description: s.razon1Desc,
-  },
-  {
-    icon: ClipboardList,
-    image: "https://assets.prebuiltui.com/components/blog-sections/blogImg_2.png",
-    tag: s.razon2Tag,
-    note: s.razon2Note,
-    title: s.razon2Title,
-    description: s.razon2Desc,
-  },
-  {
     icon: ShieldCheck,
-    image: "https://assets.prebuiltui.com/components/blog-sections/blogImg_3.png",
-    tag: s.razon3Tag,
-    note: s.razon3Note,
-    title: s.razon3Title,
-    description: s.razon3Desc,
+    image: "/images/juridico.jpg",
+    tag: e.confianza,
+    note: e.revisionDocumental,
+    title: e.certezaTitulo,
+    description: e.certezaDesc,
+  },
+  {
+    icon: Award,
+    image: "/images/experiencia.jpg",
+    tag: e.trayectoria,
+    note: e.sieteAnios,
+    title: e.experienciaTitulo,
+    description: e.experienciaDesc,
+  },
+  {
+    icon: CheckCircle2,
+    image: "/images/filtrado.webp",
+    tag: e.proteccion,
+    note: e.prospectos,
+    title: e.filtradoTitulo,
+    description: e.filtradoDesc,
   },
 ]
 
@@ -252,13 +253,13 @@ export default function SobreNosotrosPage() {
               className="flex flex-col items-center text-center mb-10"
             >
               <span className="text-sm text-slate-50 border border-zinc-800 px-5 py-1 rounded-full">
-                {s.whyBadge[locale]}
+                {e.badge[locale]}
               </span>
               <h2 className="text-4xl font-medium text-white mt-5">
-                {s.whyTitulo[locale]}
+                {e.titulo[locale]}
               </h2>
               <p className="text-sm text-white mt-2 max-w-xl">
-                {s.whyP[locale]}
+                {e.subtitulo[locale]}
               </p>
             </motion.div>
 
@@ -267,25 +268,25 @@ export default function SobreNosotrosPage() {
                 <motion.div
                   key={item.title.es}
                   variants={fadeInUp}
-                  className="group transition-all duration-300"
+                  className="group rounded-2xl border border-zinc-800 p-4 transition-all duration-300 hover:border-zinc-700"
                 >
                   <img
                     src={item.image}
                     alt=""
                     loading="lazy"
-                    className="w-full object-cover rounded-2xl mb-5 transition-transform duration-500 group-hover:scale-105"
+                    className="aspect-video w-full object-cover rounded-2xl mb-5 transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="flex items-center gap-4 mb-2">
+                  <div className="flex items-center gap-4 mb-2 px-2">
                     <p className="text-xs text-zinc-200">{item.tag[locale]}</p>
                     <div className="flex items-center gap-2">
                       <item.icon className="size-3 text-zinc-300" aria-hidden />
                       <span className="text-xs text-zinc-200">{item.note[locale]}</span>
                     </div>
                   </div>
-                  <h3 className="text-base/6 font-medium text-white max-w-2xs">
+                  <h3 className="px-2 text-base/6 font-medium text-white max-w-2xs">
                     {item.title[locale]}
                   </h3>
-                  <p className="mt-2 text-sm/5 font-light text-zinc-300">
+                  <p className="mt-2 px-2 pb-2 text-sm/5 font-light text-zinc-300">
                     {item.description[locale]}
                   </p>
                 </motion.div>

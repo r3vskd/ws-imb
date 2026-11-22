@@ -21,13 +21,17 @@ import {
   X,
   SlidersHorizontal,
   MessageCircle,
+  FileText,
 } from 'lucide-react'
-import { REAL_PROPERTIES, PROPERTY_CATEGORIES, PROPERTY_AMENITIES, propertyHasAmenity, Property, PropertyCategory, PropertyAmenity } from "@/lib/properties"
+import { REAL_PROPERTIES, PROPERTY_CATEGORIES, PROPERTY_AMENITIES, propertyHasAmenity, displayArea, Property, PropertyCategory, PropertyAmenity } from "@/lib/properties"
 import { PriceRangeSlider, PRICE_RANGE_MIN, PRICE_RANGE_MAX, formatPriceMXN } from "@/components/propiedades/price-range-slider"
 import { Navbar } from "@/components/layout/navbar"
 import { Footer } from "@/components/layout/footer"
 import { trackMetaEvent } from "@/components/analytics/meta-pixel"
 import { AdvisorSelectorModal } from "@/components/layout/advisor-selector-modal"
+import { PropertyDetailModal } from "@/components/propiedades/property-detail-modal"
+import { downloadPropertyPdf } from "@/lib/property-pdf"
+import { ENABLE_FICHA_TECNICA } from "@/lib/features"
 import { useLocale } from "@/lib/i18n"
 import { dict, localizePropertyTitle } from "@/lib/i18n-dict"
 import Link from "next/link"
@@ -69,6 +73,7 @@ function PropertyCard({ property }: { property: Property }) {
   const { locale } = useLocale()
   const p = dict.propiedades
   const [selectedProperty, setSelectedProperty] = React.useState<Property | null>(null)
+  const [detailOpen, setDetailOpen] = React.useState(false)
 
   const handleWhatsApp = (property: Property) => {
     trackMetaEvent('ViewContent', {
@@ -80,11 +85,24 @@ function PropertyCard({ property }: { property: Property }) {
     setSelectedProperty(property)
   }
 
+  const openDetail = () => setDetailOpen(true)
+
   return (
     <>
       <motion.article
         variants={fadeInUp}
-        className="group relative aspect-[4/3] min-h-[19rem] overflow-hidden rounded-xl max-md:aspect-auto"
+        role="button"
+        tabIndex={0}
+        aria-label={`${p.detail.verDetalle[locale]}: ${localizePropertyTitle(property.title, locale)}`}
+        onClick={openDetail}
+        onKeyDown={(event) => {
+          if (event.target !== event.currentTarget) return
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault()
+            openDetail()
+          }
+        }}
+        className="group relative aspect-[4/3] min-h-[19rem] cursor-pointer overflow-hidden rounded-xl max-md:aspect-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground/40 focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         <img
           src={
@@ -138,7 +156,7 @@ function PropertyCard({ property }: { property: Property }) {
               )}
               <span className="inline-flex items-center gap-1">
                 <Home className="size-4" aria-hidden />
-                {property.constructionArea}
+                {displayArea(property)}
               </span>
             </div>
 
@@ -146,14 +164,34 @@ function PropertyCard({ property }: { property: Property }) {
               {property.description}
             </p>
 
-            <Button
-              onClick={() => handleWhatsApp(property)}
-              className="group mt-3 h-9 w-fit rounded-md border-0 bg-white/10 px-4 text-xs font-semibold text-white backdrop-blur-sm hover:bg-white/20"
-            >
-              <MessageCircle className="mr-2 size-4" />
-              {p.consultar[locale]}
-              <ArrowRight className="ml-2 size-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </Button>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <Button
+                onClick={(event) => {
+                  event.stopPropagation()
+                  handleWhatsApp(property)
+                }}
+                onKeyDown={(event) => event.stopPropagation()}
+                className="group h-9 w-fit rounded-md border-0 bg-white/10 px-4 text-xs font-semibold text-white backdrop-blur-sm hover:bg-white/20"
+              >
+                <MessageCircle className="mr-2 size-4" />
+                {p.consultar[locale]}
+                <ArrowRight className="ml-2 size-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </Button>
+              {ENABLE_FICHA_TECNICA && (
+                <Button
+                  type="button"
+                  onClick={(event) => {
+                    event.stopPropagation()
+                    void downloadPropertyPdf(property, locale)
+                  }}
+                  onKeyDown={(event) => event.stopPropagation()}
+                  className="group h-9 w-fit rounded-md border-0 bg-white/10 px-4 text-xs font-semibold text-white backdrop-blur-sm hover:bg-white/20"
+                >
+                  <FileText className="mr-2 size-4" aria-hidden />
+                  {p.detail.ficha[locale]}
+                </Button>
+              )}
+            </div>
           </div>
         </div>
       </motion.article>
@@ -163,6 +201,15 @@ function PropertyCard({ property }: { property: Property }) {
         onClose={() => setSelectedProperty(null)}
         propertyTitle={selectedProperty?.title}
         propertyPrice={selectedProperty?.price}
+      />
+
+      <PropertyDetailModal
+        property={detailOpen ? property : null}
+        onClose={() => setDetailOpen(false)}
+        onWhatsApp={(prop) => {
+          setDetailOpen(false)
+          handleWhatsApp(prop)
+        }}
       />
     </>
   )
@@ -182,11 +229,14 @@ function PropiedadesContent() {
   const searchParams = useSearchParams()
   const router = useRouter()
 
-  const tipoInicial = searchParams.get('tipo') === 'rentas' ? 'Renta' : 'Venta'
-  const [activeTab, setActiveTab] = React.useState<'Venta' | 'Renta'>(tipoInicial)
+  const tipoParam = searchParams.get('tipo')
+  const tipoInicial: 'Todas' | 'Venta' | 'Renta' =
+    tipoParam === 'rentas' ? 'Renta' : tipoParam === 'ventas' ? 'Venta' : 'Todas'
+  const [activeTab, setActiveTab] = React.useState<'Todas' | 'Venta' | 'Renta'>(tipoInicial)
   const [selectedCategory, setSelectedCategory] = React.useState<PropertyCategory | null>(null)
   const [selectedAmenities, setSelectedAmenities] = React.useState<PropertyAmenity[]>([])
   const [priceRange, setPriceRange] = React.useState<[number, number]>([PRICE_RANGE_MIN, PRICE_RANGE_MAX])
+  const [priceTouched, setPriceTouched] = React.useState(false)
   const [searchQuery, setSearchQuery] = React.useState(searchParams.get('q') ?? '')
   const [currentPage, setCurrentPage] = React.useState(1)
   const [showFilters, setShowFilters] = React.useState(false)
@@ -203,7 +253,9 @@ function PropiedadesContent() {
   const filteredProperties = React.useMemo(() => {
     let results = REAL_PROPERTIES
 
-    results = results.filter(p => p.type === activeTab)
+    if (activeTab !== 'Todas') {
+      results = results.filter(p => p.type === activeTab)
+    }
 
     if (selectedCategory) {
       results = results.filter(p => p.category === selectedCategory)
@@ -213,9 +265,11 @@ function PropiedadesContent() {
       results = results.filter(p => selectedAmenities.every(a => propertyHasAmenity(p, a)))
     }
 
-    results = results.filter(
-      p => p.numericPrice >= priceRange[0] && p.numericPrice <= priceRange[1],
-    )
+    if (priceTouched) {
+      results = results.filter(
+        p => p.numericPrice >= priceRange[0] && p.numericPrice <= priceRange[1],
+      )
+    }
 
     if (searchQuery.trim()) {
       const terms = normalizeText(searchQuery).split(/\s+/).filter(Boolean)
@@ -234,7 +288,7 @@ function PropiedadesContent() {
     }
 
     return results
-  }, [activeTab, selectedCategory, selectedAmenities, priceRange, searchQuery])
+  }, [activeTab, selectedCategory, selectedAmenities, priceRange, priceTouched, searchQuery])
 
   const totalPages = Math.ceil(filteredProperties.length / PROPERTIES_PER_PAGE)
   const paginatedProperties = filteredProperties.slice(
@@ -242,12 +296,13 @@ function PropiedadesContent() {
     currentPage * PROPERTIES_PER_PAGE
   )
 
-  const handleTabChange = (tab: 'Venta' | 'Renta') => {
+  const handleTabChange = (tab: 'Todas' | 'Venta' | 'Renta') => {
     setActiveTab(tab)
     setSelectedCategory(null)
     setCurrentPage(1)
     const params = new URLSearchParams(searchParams.toString())
-    params.set('tipo', tab === 'Venta' ? 'ventas' : 'rentas')
+    if (tab === 'Todas') params.delete('tipo')
+    else params.set('tipo', tab === 'Venta' ? 'ventas' : 'rentas')
     if (searchQuery.trim()) params.set('q', searchQuery.trim())
     else params.delete('q')
     router.replace(`/propiedades?${params.toString()}`, { scroll: false })
@@ -269,6 +324,7 @@ function PropiedadesContent() {
 
   const handlePriceChange = (value: [number, number]) => {
     setPriceRange(value)
+    setPriceTouched(true)
     setCurrentPage(1)
   }
 
@@ -281,6 +337,7 @@ function PropiedadesContent() {
     setSelectedCategory(null)
     setSelectedAmenities([])
     setPriceRange([PRICE_RANGE_MIN, PRICE_RANGE_MAX])
+    setPriceTouched(false)
     setSearchQuery('')
     setCurrentPage(1)
     const params = new URLSearchParams(searchParams.toString())
@@ -326,17 +383,21 @@ function PropiedadesContent() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex flex-col sm:flex-row items-center gap-4">
             <div className="flex w-full items-center rounded-lg border border-border bg-card p-1 sm:w-auto">
-              {(['Venta', 'Renta'] as const).map((tab) => (
+              {([
+                ['Todas', p.todas[locale]],
+                ['Venta', p.ventas[locale]],
+                ['Renta', p.rentas[locale]],
+              ] as const).map(([tab, label]) => (
                 <button
                   key={tab}
                   onClick={() => handleTabChange(tab)}
-                  className={`flex-1 rounded-lg px-6 py-2.5 text-sm font-semibold transition-all duration-200 sm:flex-none ${
+                  className={`flex-1 rounded-lg px-5 py-2.5 text-sm font-semibold transition-all duration-200 sm:flex-none ${
                     activeTab === tab
                       ? 'ws-black-surface text-white'
                       : 'text-muted-foreground hover:text-foreground'
                   }`}
                 >
-                  {tab === 'Venta' ? p.ventas[locale] : p.rentas[locale]}
+                  {label}
                 </button>
               ))}
             </div>

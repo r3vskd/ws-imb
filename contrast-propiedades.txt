@@ -1,0 +1,56 @@
+CONTRASTE — WEB WS (/propiedades)  vs  NOCNOK CRM (Publicada + Wendy)
+==============================================================================
+Generado: 2026-11-22 11:42
+Web (lib/properties.ts): 36 propiedades
+NocNok (Publicada + Wendy): 57 propiedades
+Presentes en ambos: 36
+Faltantes en la web: 21
+En la web pero NO en el filtro Publicada+Wendy: 0
+
+MISSING — 21 propiedades del CRM que no están en la web
+------------------------------------------------------------------------------
+01. WS008  ·  NN-HAG177  ·  Publicada  ·  Departamento en renta en Los Héroes, Mérida, Yucatán
+     Precio: 4,300 MXN Renta  ·  1 / 1  ·  Los Héroes, Mérida, Yucatán
+02. WS016  ·  NN-HIF824  ·  Publicada  ·  CASA EN RENTA FRACC. GRAN SAN PEDRO CHOLUL
+     Precio: 8,500 MXN Renta  ·  2 / 1  ·  San Pedro Cholul, Mérida, Yucatán
+03. WS025  ·  NN-HCH974  ·  Publicada  ·  DEPARTAMENTO EN RENTA VERGEL II
+     Precio: 5,500 MXN Renta  ·  1 / 1  ·  Vergel II, Mérida, Yucatán
+04. WS075  ·  NN-HGF366  ·  Publicada  ·  GRAN CASA EN RENTA, CHICXULUB PUERTO YUCATÁN. EQUIPADA.
+     Precio: 26,000 MXN Renta  ·  3 / 2  ·  Chicxulub Puerto, Progreso, Yucatán
+05. WS076  ·  NN-HGG368  ·  Publicada  ·  Terreno en Caucel con Excelente ubicación. Monoambiente.
+     Precio: 6,500 MXN Renta  ·   /   ·  Caucel, Mérida, Yucatán
+06. WS077  ·  NN-HGV163  ·  Publicada  ·  Casa en Renta | Chicxulub Puerto a 3 cuadras de la playa
+     Precio: 20,000 MXN Renta  ·  2 / 1  ·  Chicxulub Puerto, Progreso, Yucatán
+07. WS078  ·  NN-HGV200  ·  Publicada  ·  Casa con piscina en Colonia Centro | Estilo Increíble
+     Precio: 23,000 MXN Renta  ·  2 / 1  ·  Merida Centro, Mérida, Yucatán
+08. WS079  ·  NN-HGV847  ·  Publicada  ·  Casa en Pensiones | Excelente ubicación
+     Precio: 12,000 MXN Renta  ·  1 / 2  ·  Pensiones, Mérida, Yucatán
+09. WS080  ·  NN-HGV881  ·  Publicada  ·  Casa con piscina en Colonia Centro | Excelente ubicación | Muy bonitos acabados
+     Precio: 10,000 MXN Renta  ·  1 / 1  ·  Merida Centro, Mérida, Yucatán
+10. WS082  ·  NN-HHM800  ·  Publicada  ·  Venta de Naves Industriales | Carretera Mérida–Cancún
+     Precio: 8,200,000 MXN Venta  ·   /   ·  Teya, Kanasín, Yucatán
+11. WS083  ·  NN-HHR452  ·  Publicada  ·  Casa con Piscina en Chicxulub Puerto
+     Precio: 25,000 MXN Renta  ·  4 / 4  ·  Chicxulub Puerto, Progreso, Yucatán
+12. WS084  ·  NN-HHS203  ·  Publicada  ·  Departamento en Altabrisa, Mérida, Yucatán
+     Precio: 7,000 MXN Renta  ·  1 / 1  ·  Altabrisa, Mérida, Yucatán
+13. WS085  ·  NN-HHS220  ·  Publicada  ·  Departamento en Altabrisa, Mérida, Yucatán
+     Precio: 13,000 MXN Renta  ·  3 / 3  ·  Altabrisa, Mérida, Yucatán
+14. WS086  ·  NN-HGZ367  ·  Publicada  ·  Casa en Chicxulub Puerto a 3 cuadras de la playa
+     Precio: 15,000 MXN Renta  ·  2 / 1  ·  Chicxulub Puerto, Progreso, Yucatán
+15. WS087  ·  NN-HIA330  ·  Publicada  ·  LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH
+     Precio: 1,200,000 MXN Venta  ·   /   ·  Sitpach, Mérida, Yucatán
+16. WS088  ·  NN-HIA444  ·  Publicada  ·  LOTES RESIDENCIALES EN VENTA | EXCLUSIVOS | SITPATCH
+     Precio: 2,100,000 MXN Venta  ·   /   ·  Sitpach, Mérida, Yucatán
+17. WS089  ·  NN-HIA489  ·  Publicada  ·  Casa Exclusiva Estilo Mediterraneo.
+     Precio: 7,000,000 MXN Venta  ·  3 / 4  ·  Sitpach, Mérida, Yucatán
+18. WS090  ·  NN-HIA573  ·  Publicada  ·  Casa en Altabrisa con Alberca en privada.
+     Precio: 4,500,000 MXN Venta  ·  3 / 4  ·  Conkal, Conkal, Yucatán
+19. WS091  ·  NN-HIA588  ·  Publicada  ·  Departamento en Montebello, Mérida. Equipado.
+     Precio: 3,400,000 MXN Venta  ·  2 / 2  ·  Montebello, Mérida, Yucatán
+20. WS093  ·  NN-HIV547  ·  Publicada  ·  DEPARTAMENTOS EN RENTA EN CHUBURNA
+     Precio: 5,000 MXN Renta  ·  1 / 1  ·  San Pedro Uxmal, Mérida, Yucatán
+21. —  ·  NN-HIF247  ·  Publicada  ·  CASA EN VENTA CONKAL, YUCATAN
+     Precio: 3,100,000 MXN Venta  ·  3 / 4  ·  Conkal, Conkal, Yucatán
+
+WEB SIN COINCIDENCIA — 0
+------------------------------------------------------------------------------

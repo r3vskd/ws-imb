@@ -6,7 +6,7 @@ import { useInView } from "react-intersection-observer"
 import { Button } from "@/components/ui/button"
 import { Navbar } from "@/components/layout/navbar"
 import { Footer } from "@/components/layout/footer"
-import { REAL_PROPERTIES, Property } from "@/lib/properties"
+import { REAL_PROPERTIES, displayArea, Property } from "@/lib/properties"
 import { trackMetaEvent } from "@/components/analytics/meta-pixel"
 import { Testimonials } from "@/components/cuicui/testimonials"
 import { TestimonialCard } from "@/components/cuicui/testimony-card"
@@ -690,7 +690,7 @@ export default function HomePage() {
                       </span>
                       <span className="inline-flex items-center gap-1">
                         <Home className="size-4" aria-hidden />
-                        {property.constructionArea}
+                        {displayArea(property)}
                       </span>
                     </div>
 
