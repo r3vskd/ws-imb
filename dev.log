@@ -1,0 +1,11 @@
+npm notice run my-v0-project@0.1.0 dev
+npm notice run node scripts/dev.mjs
+   ▲ Next.js 15.2.6
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.80:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.6s
+ ○ Compiling /tools ...
+ ✓ Compiled /tools in 10.7s (1375 modules)

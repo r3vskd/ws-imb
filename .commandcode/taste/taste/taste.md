@@ -15,4 +15,8 @@
 - Wants detail content shown in full, not abbreviated: descriptions must not be truncated with "…" and the complete amenity/feature list must be displayed, even when the source data must be re-imported to store it untruncated. Confidence: 0.6
 - Expects changes to be strictly scoped to what was asked: removing a menu entry/nav button should leave the underlying page, route and feature intact ("only that, not the page"). Confidence: 0.65
 - When asking where a piece of copy or a section lives, wants a direct answer with the file (and line) only — "just tell me where…", no code changes or redesign. Confidence: 0.6
+- Keeps secrets/API keys (NocNok key, session token) in `.env.local` and expects them to be sourced from there — he updates that file and then says "done, check now" / "apikey updated on .env.local", never pasting credentials in chat or wanting them hardcoded.
+  Confidence: 0.6
+- For generated marketing graphics prefers an editorial, multi-image composition (photo mosaic with design elements, thickened serif/formal typography) over a single photo with a plain text overlay ("mosaic-style, with more aesthetics and elements and formal font").
+  Confidence: 0.5
 - Wants the navbar fully transparent at the top of the page and only gaining its blurred/tinted background once the page is scrolled; in light mode the text and icons must turn white while in that top-transparent state. Confidence: 0.6
